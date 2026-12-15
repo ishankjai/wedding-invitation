@@ -48,7 +48,7 @@ export default function App() {
           <HeroSection />
           <ScratchReveal onAllRevealed={() => setScratchUnlocked(true)} />
           <CountdownSection unlocked={scratchUnlocked} />
-          <StorySection />
+          {/* <StorySection /> */}
           <EventSection />
           <GallerySection />
           <RSVPSection />
