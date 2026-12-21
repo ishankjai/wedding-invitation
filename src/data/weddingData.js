@@ -74,7 +74,7 @@ export const weddingData = {
       name: 'Engagement & Haldi',
       tagline: 'A splash of sunshine and blessings',
       date: '20 January 2027',
-      day: 'Saturday',
+      day: 'Wednesday',
       time: '10:00 AM onwards',
       venue: 'Gurukul, Rishabhdev, Udaipur',
       icon: '✦',
