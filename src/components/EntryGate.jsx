@@ -50,9 +50,9 @@ export default function EntryGate({ onOpen }) {
 
       <div className="gate-card" ref={cardRef}>
         <div className="gate-monogram">
-          <span>I</span>
-          <span className="gate-and">&amp;</span>
           <span>N</span>
+          <span className="gate-and">&amp;</span>
+          <span>I</span>
         </div>
 
         <div className="gate-line" />
@@ -60,7 +60,7 @@ export default function EntryGate({ onOpen }) {
         <p className="gate-sub small-caps">— You are invited —</p>
 
         <h1 className="gate-names">
-          {weddingData.couple.groom.name} <em>&amp;</em> {weddingData.couple.bride.name}
+          {weddingData.couple.bride.name} <em>&amp;</em> {weddingData.couple.groom.name}
         </h1>
 
         <p className="gate-sub">{weddingData.date.full} · {weddingData.date.day}</p>

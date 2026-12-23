@@ -1,16 +1,16 @@
 export const weddingData = {
   couple: {
-    groom: {
-      name: 'Ishank',
-      fullName: 'Ishank Jain',
-      parents: 'Bhavesh Jain (Surti) & Anupa Jain',
-      relation: 'Son of'
-    },
     bride: {
       name: 'Noopur',
       fullName: 'Noopur Jain',
       parents: 'Niraj Mehta & Leena Jain',
       relation: 'Daughter of'
+    },
+    groom: {
+      name: 'Ishank',
+      fullName: 'Ishank Jain',
+      parents: 'Bhavesh Jain (Surti) & Anupa Jain',
+      relation: 'Son of'
     }
   },
   date: {
@@ -78,29 +78,44 @@ export const weddingData = {
       time: '10:00 AM onwards',
       venue: 'Gurukul, Rishabhdev, Udaipur',
       icon: '✦',
-      directionsUrl: 'https://maps.app.goo.gl/go9iirELnwTWMncx8'
+      theme: 'haldi',
+      directionsUrl: 'https://maps.app.goo.gl/DbvLfFoaYmzPXr9Q8'
     },
     {
-      id: 'dandiya',
-      name: 'Dandiya Night',
+      id: 'jinendra_darshan',
+      name: 'Jinendra Darshan',
       tagline: 'Whispers of love in henna art',
       date: '24 January 2027',
       day: 'Sunday',
       time: '7:00 PM onwards',
-      venue: 'Adinath Apartment, Adarsh Nagar, Dungarpur',
+      venue: 'At Home',
       icon: '❀',
-      directionsUrl: 'https://maps.app.goo.gl/KsiP3PtYZzJvSSx19'
+      theme: 'darshan',
+      directionsUrl: 'https://maps.app.goo.gl/UC4Tjd4XiTVmsdZD9'
     },
     {
-      id: 'binoli',
-      name: 'Binoli',
+      id: 'mayra',
+      name: 'Mayra',
+      tagline: 'Tradition, tears of joy, and endless blessings—Mayra magic.',
+      date: '25 January 2027',
+      day: 'Monday',
+      time: '9:00 AM onwards',
+      venue: 'Gurukul, Rishabhdev, Udaipur',
+      icon: '✨',
+      theme: 'mayra',
+      directionsUrl: 'https://maps.app.goo.gl/VD5NdZ9jNF7F8Ji1A'
+    },
+    {
+      id: 'sangeet',
+      name: 'Sangeet',
       tagline: 'An evening of music, dance & joy',
       date: '25 January 2027',
       day: 'Monday',
       time: '7:00 PM onwards',
-      venue: 'Adinath Apartment, Adarsh Nagar, Dungarpur',
+      venue: 'Gurukul, Rishabhdev, Udaipur',
       icon: '♪',
-      directionsUrl: 'https://maps.app.goo.gl/KsiP3PtYZzJvSSx19'
+      theme: 'sangeet',
+      directionsUrl: 'https://maps.app.goo.gl/VD5NdZ9jNF7F8Ji1A'
     },
     {
       id: 'wedding',
@@ -108,10 +123,11 @@ export const weddingData = {
       tagline: 'The sacred union',
       date: '26 January 2027',
       day: 'Tuesday',
-      time: '5:30 PM onwards',
+      time: '5:00 PM onwards',
       venue: 'Gurukul, Rishabhdev, Udaipur',
       icon: '✺',
-      directionsUrl: 'https://maps.app.goo.gl/go9iirELnwTWMncx8'
+      theme: 'wedding',
+      directionsUrl: 'https://maps.app.goo.gl/VD5NdZ9jNF7F8Ji1A'
     },
     {
       id: 'reception',
@@ -122,18 +138,19 @@ export const weddingData = {
       time: '5:30 PM onwards',
       venue: 'Vagad Gandhi Vatika, Dungarpur',
       icon: '✦',
+      theme: 'reception',
       directionsUrl: 'https://maps.app.goo.gl/fSVsDpeQXqLrq5Nv6'
     }
   ],
   gallery: [
-    '/assets/images/11.jpeg',
     '/assets/images/8.jpeg',
+    '/assets/images/11.jpeg',
     '/assets/images/9.jpeg',
     '/assets/images/12.jpeg',
   ],
   footer: {
     thankYou: 'Thank you for being part of our journey',
-    signature: 'Ishank ❤ Noopur',
+    signature: 'Noopur ❤ Ishank',
     date: '26 January 2027'
   }
 };

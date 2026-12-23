@@ -44,7 +44,7 @@ export default function EventSection() {
       <div className="section-inner">
         <div className="section-heading">
           <span className="eyebrow">Wedding Celebrations</span>
-          <h2 className="section-title">Five Days of Forever</h2>
+          <h2 className="section-title">Days of Forever</h2>
           <div className="divider">✦</div>
           <p className="section-sub">
             Join us as we paint the days leading to our union with colour, music, light & love.
@@ -53,7 +53,7 @@ export default function EventSection() {
 
         <div className="events-grid">
           {weddingData.events.map((e) => (
-            <article className="event-card" key={e.id}>
+            <article className={`event-card theme-${e.theme || 'default'}`} key={e.id}>
               <span className="event-icon">{e.icon}</span>
               <h3 className="event-name">{e.name}</h3>
               <p className="event-tagline">{e.tagline}</p>

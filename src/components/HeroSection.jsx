@@ -73,19 +73,19 @@ export default function HeroSection() {
         <p className="hero-invite-text">{weddingData.invitationText}</p>
 
         <h1 className="hero-names">
-          <span className="hero-name">{groom.name.toUpperCase()}</span>
-          <span className="hero-amp">&amp;</span>
           <span className="hero-name">{bride.name.toUpperCase()}</span>
+          <span className="hero-amp">&amp;</span>
+          <span className="hero-name">{groom.name.toUpperCase()}</span>
         </h1>
 
         <div className="hero-parents">
           <div className="hero-parent">
-            <span className="label">{groom.relation}</span>
-            <span className="names">{groom.parents}</span>
-          </div>
-          <div className="hero-parent">
             <span className="label">{bride.relation}</span>
             <span className="names">{bride.parents}</span>
+          </div>
+          <div className="hero-parent">
+            <span className="label">{groom.relation}</span>
+            <span className="names">{groom.parents}</span>
           </div>
         </div>
 
